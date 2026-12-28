@@ -223,6 +223,7 @@ npm run build        # production build — also catches type/build errors CI ca
 │   │   ├── navbar.tsx, footer.tsx, auth-layout.tsx, providers.tsx
 │   │   ├── wallet-connect-button.tsx, ticket-mockup.tsx, event-details.tsx
 │   │   └── logo.tsx, json-ld.tsx, marquee.tsx, particle-network.tsx, audience-toggle.tsx
+│   ├── i18n.ts                   # next-intl request config
 │   └── lib
 │       ├── wallet.ts             # Freighter connect/sign wrapper
 │       ├── onchain.ts            # build -> sign -> confirm helper
@@ -241,6 +242,7 @@ npm run build        # production build — also catches type/build errors CI ca
 │       ├── network.ts            # configured Stellar network and passphrase mismatch check
 │       └── clipboard.ts          # copy-to-clipboard with a fallback
 ├── docs                          # architecture, wallet integration, design system, FAQ
+├── messages                      # translation strings
 ├── public                        # static assets
 ├── Dockerfile / docker-compose.yml
 ├── AGENTS.md / CLAUDE.md         # notes for AI coding assistants on Next.js 16 breaking changes
