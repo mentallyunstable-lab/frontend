@@ -212,8 +212,10 @@ npm run build        # production build — also catches type/build errors CI ca
 │   │   ├── robots.ts             # robots.txt
 │   │   ├── sitemap.ts            # sitemap.xml
 │   │   ├── icon.tsx              # generated favicon
+│   │   ├── favicon.ico
+│   │   ├── logo-512              # route serving the 512×512 logo for structured data
 │   │   └── opengraph-image.tsx   # generated social-share image
-│   ├── components                # shared UI, tests beside each file
+│   ├── components                # shared UI and its tests
 │   │   ├── button.tsx, pill-button.tsx, text-field.tsx, form-field.tsx, form-error.tsx
 │   │   ├── confirm-dialog.tsx, copy-button.tsx, status-badge.tsx, breadcrumbs.tsx
 │   │   ├── ticket-qr.tsx         # scannable QR for a ticket's gate code
@@ -236,6 +238,7 @@ npm run build        # production build — also catches type/build errors CI ca
 │       ├── revoke-confirm.ts     # one-line description of a ticket being revoked
 │       ├── transfer-notice.ts    # notice shown after a ticket transfer
 │       ├── structured-data.ts    # schema.org JSON-LD for the site
+│       ├── network.ts            # configured Stellar network and passphrase mismatch check
 │       └── clipboard.ts          # copy-to-clipboard with a fallback
 ├── docs                          # architecture, wallet integration, design system, FAQ
 ├── public                        # static assets
